@@ -1,0 +1,172 @@
+{
+  "hero": {
+    "eyebrow": "Northstar Atelier",
+    "title": "Street-ready apparel with a polished editorial edge.",
+    "description": "A bold demo storefront for modern essentials, oversized layers, and high-rotation pieces built from local dummy data."
+  },
+  "collections": [
+    {
+      "id": "new-arrivals",
+      "name": "New Arrivals",
+      "description": "Fresh drops curated for elevated everyday wear."
+    },
+    {
+      "id": "best-sellers",
+      "name": "Best Sellers",
+      "description": "The silhouettes shoppers keep coming back for."
+    },
+    {
+      "id": "weekend-edit",
+      "name": "Weekend Edit",
+      "description": "Relaxed layers and essentials made for off-duty styling."
+    }
+  ],
+  "products": [
+    {
+      "id": "puffer-jacket-01",
+      "name": "Aero Puffer Jacket",
+      "category": "Outerwear",
+      "collection": "new-arrivals",
+      "price": 168,
+      "rating": 4.8,
+      "reviews": 124,
+      "tag": "Trending",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Onyx", "Cloud"],
+      "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "A lightweight insulated layer with a cropped shape, matte finish, and city-proof warmth.",
+      "details": ["Water-resistant shell", "Dual zip pockets", "Recycled fill insulation"]
+    },
+    {
+      "id": "hoodie-02",
+      "name": "Studio Oversized Hoodie",
+      "category": "Sweatshirts",
+      "collection": "best-sellers",
+      "price": 88,
+      "rating": 4.9,
+      "reviews": 219,
+      "tag": "Best Seller",
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": ["Stone", "Graphite", "Olive"],
+      "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Brushed fleece comfort with exaggerated proportions and premium rib trim.",
+      "details": ["Heavyweight cotton blend", "Dropped shoulders", "Soft brushed interior"]
+    },
+    {
+      "id": "trouser-03",
+      "name": "Tailored Utility Trouser",
+      "category": "Bottoms",
+      "collection": "weekend-edit",
+      "price": 112,
+      "rating": 4.7,
+      "reviews": 98,
+      "tag": "Staff Pick",
+      "sizes": ["28", "30", "32", "34"],
+      "colors": ["Sand", "Black"],
+      "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "A tapered trouser with workwear utility pockets and a clean tailored finish.",
+      "details": ["Tapered leg", "Hidden elastic waistband", "Garment-dyed finish"]
+    },
+    {
+      "id": "tee-04",
+      "name": "Boxy Heavy Tee",
+      "category": "Tops",
+      "collection": "best-sellers",
+      "price": 42,
+      "rating": 4.6,
+      "reviews": 310,
+      "tag": "Everyday",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["White", "Ink", "Clay"],
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Dense cotton jersey cut with a wider body and a structured drape.",
+      "details": ["240gsm cotton", "Relaxed boxy fit", "Pre-shrunk fabric"]
+    },
+    {
+      "id": "dress-05",
+      "name": "Midnight Slip Dress",
+      "category": "Dresses",
+      "collection": "new-arrivals",
+      "price": 134,
+      "rating": 4.8,
+      "reviews": 76,
+      "tag": "New",
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": ["Midnight", "Rose"],
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "Bias-cut satin dress designed for evenings, events, and elevated layering.",
+      "details": ["Adjustable straps", "Soft sheen finish", "Side slit detail"]
+    },
+    {
+      "id": "shirt-06",
+      "name": "Pinstripe Resort Shirt",
+      "category": "Shirts",
+      "collection": "weekend-edit",
+      "price": 74,
+      "rating": 4.5,
+      "reviews": 88,
+      "tag": "Weekend",
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Sky", "Ivory"],
+      "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80"
+      ],
+      "description": "An airy open-collar shirt with subtle stripes and a relaxed summer shape.",
+      "details": ["Breathable woven fabric", "Open resort collar", "Straight hem"]
+    }
+  ],
+  "profile": {
+    "name": "Avery Morgan",
+    "email": "avery@northstaratelier.com",
+    "phone": "+1 (415) 555-0182",
+    "location": "San Francisco, CA",
+    "membership": "Gold Member",
+    "address": "742 Market Street, Apt 12",
+    "city": "San Francisco",
+    "postalCode": "94103"
+  },
+  "orders": [
+    {
+      "id": "NS-1048",
+      "date": "2026-02-26",
+      "status": "Delivered",
+      "total": 256,
+      "items": ["Studio Oversized Hoodie", "Boxy Heavy Tee"]
+    },
+    {
+      "id": "NS-1079",
+      "date": "2026-03-08",
+      "status": "In Transit",
+      "total": 168,
+      "items": ["Aero Puffer Jacket"]
+    }
+  ]
+}
